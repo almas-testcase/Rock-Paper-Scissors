@@ -1,0 +1,59 @@
+*
+{
+    margin:0;
+    padding:0;
+}
+h1
+{
+    background-color: #1d1e2e;
+    color:white;
+    text-align: center;
+}
+img
+{
+    height:200px;
+    width:200px;
+    object-fit: cover;  /* picture thik moto set hooar jonno*/
+    border-radius: 50%;
+}
+img:hover
+{
+    opacity: 0.5;
+    cursor: pointer;
+}
+.choices
+{
+    margin-top:50px;
+    display: flex;
+    justify-content: center;
+    gap:50px;
+}
+.score
+{
+    font-size: 70px;
+    text-align: center;
+}
+.score_board
+{
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+#msg
+{
+    margin-top: 40px;
+    font-size: 50px;
+    text-align: center;
+    background-color: rgb(44, 38, 38);
+    color: white;
+    display: inline;
+    padding:12px;
+    border-radius: 10px;
+}
+.msg-container
+{
+    margin-top: 40px;
+    display: flex;
+    justify-content:center;
+}
